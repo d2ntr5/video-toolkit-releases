@@ -3,10 +3,10 @@
   <channel>
     <title>video-toolkit</title>
     <item>
-      <title>video-toolkit 0.27.0</title>
-      <pubDate>Sun, 22 Nov 2026 23:30:22 GMT</pubDate>
-      <sparkle:version>248</sparkle:version>
-      <sparkle:shortVersionString>0.27.0</sparkle:shortVersionString>
+      <title>video-toolkit 0.28.0</title>
+      <pubDate>Sat, 05 Dec 2026 20:26:21 GMT</pubDate>
+      <sparkle:version>254</sparkle:version>
+      <sparkle:shortVersionString>0.28.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section { margin: 0 0 14px; }
@@ -19,8 +19,21 @@ section.sparkle-installed-version > * { display: none; }
 section.sparkle-installed-version > .cur { display: block; color: #8E8E93; font-size: 0.92em; border-top: 1px solid #E5E5E5; padding-top: 6px; }
 section.sparkle-installed-version ~ section { display: none; }
 </style>
+<section data-sparkle-version="254">
+<h3>v0.28.0 <span class="tag">설치할 버전</span><small>2026. 12. 06.</small></h3>
+<ul>
+<li>설정에 「EZC 풀기」 탭을 새로 두었습니다(파일명 일괄 변경 다음).</li>
+<li>숫자 비밀번호를 넣고 「추가」(또는 Enter), 「빼기」로 하나씩 지웁니다. 지금 저장된 비밀번호는 그대로 들어 있고, 위에서부터 차례로 시도합니다. 기본은 •••• 로 가리고 「보기」로 숫자를 봅니다.</li>
+<li>비밀번호를 바꾸면 EZC 풀기 화면의 표를 바로 다시 살펴 「비밀번호 틀림」이던 파일이 맞으면 「처리 예정」으로 바뀝니다.</li>
+<li>비밀번호 기억하기 · 저장 위치 · 이미 있으면 건너뛰기 · 재생 검사 · 원본 휴지통도 이 탭으로 옮겼습니다. 화면의 「비밀번호 N개 ›」 알약을 누르면 이 탭이 열립니다(펼쳐지던 작은 판은 없앰).</li>
+<li>EZC 풀기 화면: 큰 단추 이름을 「시작」에서 「EZC 풀기」로 바꾸고, 안내 띠 안에 있던 「파일명만 변경」 · 「파일명 변경 → EZC 풀기」 · 「파일명 변경 → EZC 풀기 → 레터박스 제거」를 그 옆에 같은 크기로 놓았습니다. .2zc 파일이 없거나 실행 중이면 흐리게 보입니다. 비우기 · 파일 추가 · 선택 삭제 · 요약은 둘째 줄로, 안내 띠에는 「바꿀 범위」(고른 파일 · 전체)만 남겼습니다.</li>
+<li>설정 › 로그의 「지우기…」 · 「로그 초기화…」 단추 글자를 빨강에서 기본 글자색으로 바꿨습니다(다크에서 잘 읽히게, 앱 공통 표준 logs 5장). 확인 창 안의 「지우기」 · 「로그 초기화」는 그대로 빨강입니다.</li>
+<li>설정 › 정보의 저작권 표기를 「© 2026 d2ntr5」로 바꿨습니다(App Store 저작권과 같게, 앱 공통 표준 update-and-about 2장 6번).</li>
+</ul>
+<p class="cur">v0.28.0 (지금 버전) 이전 내용은 보여 주지 않습니다.</p>
+</section>
 <section data-sparkle-version="248">
-<h3>v0.27.0 <span class="tag">설치할 버전</span><small>2026. 11. 23.</small></h3>
+<h3>v0.27.0<small>2026. 11. 23.</small></h3>
 <ul>
 <li>설정에 「로그」 탭을 새로 두었습니다(업데이트 · 정보 바로 앞, 앱 공통 표준 logs).</li>
 <li>로그 넷을 따로 남깁니다: 앱(켜기 · 끄기 · 오류 · 경고, 20 MB), 업데이트(확인 결과 · 서버 통신 문제 · 설치 시작, 5 MB), 설정 변경(바꾼 값 ‘전 → 후’, 5 MB), 작업(도구 · 번역 작업마다 파일 이름 · 결과 · 걸린 시간 · 실패 이유, 20 MB).</li>
@@ -223,7 +236,7 @@ section.sparkle-installed-version ~ section { display: none; }
 </ul>
 <p class="cur">v0.17.5 (지금 버전) 이전 내용은 보여 주지 않습니다.</p>
 </section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/video-toolkit-releases/main/releases/video-toolkit-0.27.0.zip" length="60017517" type="application/octet-stream" sparkle:edSignature="MDkNs+2rC7LmVZ0Pr12WQl42cCj+M7iSMmhuzvXKbaZRbACZP1jL4WrzrzidwwWr21OyLWUVgzaApQ9rDJivDw=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/video-toolkit-releases/main/releases/video-toolkit-0.28.0.zip" length="60035372" type="application/octet-stream" sparkle:edSignature="EPl43Dg49V/RoQ0/EzpCx/mAAvxeag6EjkzSa5s3NZZ0LR79JCZoguF55HNMEahS7HvAIWhG95x1yNIe9TiZDg=="/>
     </item>
   </channel>
 </rss>
