@@ -3,10 +3,10 @@
   <channel>
     <title>video-toolkit</title>
     <item>
-      <title>video-toolkit 0.28.0</title>
-      <pubDate>Sat, 05 Dec 2026 20:26:21 GMT</pubDate>
-      <sparkle:version>254</sparkle:version>
-      <sparkle:shortVersionString>0.28.0</sparkle:shortVersionString>
+      <title>video-toolkit 0.28.1</title>
+      <pubDate>Mon, 07 Dec 2026 14:21:35 GMT</pubDate>
+      <sparkle:version>257</sparkle:version>
+      <sparkle:shortVersionString>0.28.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section { margin: 0 0 14px; }
@@ -19,8 +19,17 @@ section.sparkle-installed-version > * { display: none; }
 section.sparkle-installed-version > .cur { display: block; color: #8E8E93; font-size: 0.92em; border-top: 1px solid #E5E5E5; padding-top: 6px; }
 section.sparkle-installed-version ~ section { display: none; }
 </style>
+<section data-sparkle-version="257">
+<h3>v0.28.1 <span class="tag">설치할 버전</span><small>2026. 12. 07.</small></h3>
+<ul>
+<li>레터박스 제거: 「직접 지정…」 단추를 위쪽 「선택 삭제」 옆에 두었습니다. 표에서 파일 하나를 고르고 누릅니다(파일이 하나뿐이면 고르지 않아도 됩니다). 전에는 표의 상태 칸 안에 작은 링크로만 있었습니다.</li>
+<li>표의 「직접 지정…」 링크가 건너뜀 까닭이 길 때 밀려 잘리지 않게 했고, 한 번 처리한(완료 · 실패) 파일에서도 보이게 했습니다.</li>
+<li>직접 지정으로 잘라 낸 파일은 지정 값을 지웁니다. 다시 시작할 때 같은 픽셀을 한 번 더 자르지 않습니다.</li>
+</ul>
+<p class="cur">v0.28.1 (지금 버전) 이전 내용은 보여 주지 않습니다.</p>
+</section>
 <section data-sparkle-version="254">
-<h3>v0.28.0 <span class="tag">설치할 버전</span><small>2026. 12. 06.</small></h3>
+<h3>v0.28.0<small>2026. 12. 06.</small></h3>
 <ul>
 <li>설정에 「EZC 풀기」 탭을 새로 두었습니다(파일명 일괄 변경 다음).</li>
 <li>숫자 비밀번호를 넣고 「추가」(또는 Enter), 「빼기」로 하나씩 지웁니다. 지금 저장된 비밀번호는 그대로 들어 있고, 위에서부터 차례로 시도합니다. 기본은 •••• 로 가리고 「보기」로 숫자를 봅니다.</li>
@@ -236,7 +245,7 @@ section.sparkle-installed-version ~ section { display: none; }
 </ul>
 <p class="cur">v0.17.5 (지금 버전) 이전 내용은 보여 주지 않습니다.</p>
 </section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/video-toolkit-releases/main/releases/video-toolkit-0.28.0.zip" length="60035372" type="application/octet-stream" sparkle:edSignature="EPl43Dg49V/RoQ0/EzpCx/mAAvxeag6EjkzSa5s3NZZ0LR79JCZoguF55HNMEahS7HvAIWhG95x1yNIe9TiZDg=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/video-toolkit-releases/main/releases/video-toolkit-0.28.1.zip" length="60040507" type="application/octet-stream" sparkle:edSignature="10I92OhgN7bjFmXzxWTxLx+95zBGKoUB7CDt+i1YEgk2+7c1W75VXoJSNz8YUlBynm2yStG/OsNJTMH8eCdJBw=="/>
     </item>
   </channel>
 </rss>
