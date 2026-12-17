@@ -3,10 +3,10 @@
   <channel>
     <title>video-toolkit</title>
     <item>
-      <title>video-toolkit 0.29.4</title>
-      <pubDate>Wed, 16 Dec 2026 21:58:55 GMT</pubDate>
-      <sparkle:version>267</sparkle:version>
-      <sparkle:shortVersionString>0.29.4</sparkle:shortVersionString>
+      <title>video-toolkit 0.29.5</title>
+      <pubDate>Thu, 17 Dec 2026 12:35:41 GMT</pubDate>
+      <sparkle:version>269</sparkle:version>
+      <sparkle:shortVersionString>0.29.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section { margin: 0 0 14px; }
@@ -19,8 +19,17 @@ section.sparkle-installed-version > * { display: none; }
 section.sparkle-installed-version > .cur { display: block; color: #8E8E93; font-size: 0.92em; border-top: 1px solid #E5E5E5; padding-top: 6px; }
 section.sparkle-installed-version ~ section { display: none; }
 </style>
+<section data-sparkle-version="269">
+<h3>v0.29.5 <span class="tag">설치할 버전</span><small>2026. 12. 17.</small></h3>
+<ul>
+<li>화면비 바꾸기의 비율 고르기 창과 레터박스 제거 「직접 지정」 창: 고른 시각과 다른 장면(영상에 따라 10초 넘게 뒤)이 나오던 것을 고쳤습니다. 이제 고른 시각의 장면이 나옵니다.</li>
+<li>자막 편집기: 영상에 저장할 때 진행 막대가 처음에 꽉 찼다가 줄어들던 것을 고쳤습니다. 이제 빈 막대에서 시작합니다.</li>
+<li>글씨 크기를 바꿨다가 되돌리면 본 창이 조금씩 커지던 것을 고쳤습니다. 이제 처음 크기로 돌아옵니다.</li>
+</ul>
+<p class="cur">v0.29.5 (지금 버전) 이전 내용은 보여 주지 않습니다.</p>
+</section>
 <section data-sparkle-version="267">
-<h3>v0.29.4 <span class="tag">설치할 버전</span><small>2026. 12. 17.</small></h3>
+<h3>v0.29.4<small>2026. 12. 17.</small></h3>
 <ul>
 <li>EZC 비밀번호를 추가하거나 뺄 때 그 숫자가 「설정 변경」 로그(settings.log)에 그대로 남던 것을 고쳤습니다. 이제 「(바뀜)」만 적습니다(0.27.0부터 있던 문제).</li>
 <li>예전 버전이 이미 남긴 EZC 비밀번호는 앱을 처음 켤 때 설정 변경 로그와 지난 파일에서 자동으로 지웁니다. 전에 「로그 내보내기…」로 만든 zip은 그대로이니, EZC 비밀번호를 바꾼 뒤에 만든 zip이 있으면 직접 지워 주세요.</li>
@@ -287,7 +296,7 @@ section.sparkle-installed-version ~ section { display: none; }
 </ul>
 <p class="cur">v0.17.5 (지금 버전) 이전 내용은 보여 주지 않습니다.</p>
 </section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/video-toolkit-releases/main/releases/video-toolkit-0.29.4.zip" length="60164181" type="application/octet-stream" sparkle:edSignature="b2X4ZwhFyezCo144xhaDRdDK9XhLcaN7hhkc/G04zCb+1egu14dRUrIFIptgwRhuT0ZDG0B6AVWMx/DIFz9RCA=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/video-toolkit-releases/main/releases/video-toolkit-0.29.5.zip" length="60169630" type="application/octet-stream" sparkle:edSignature="+4jX6DLO+p2XmuYosjFBUNHtzCK7/uGgjKVeMpbZCrA9M3KQNdY+GiWTayjmNjXev4bl/89RPj6+p8/PH03PAw=="/>
     </item>
   </channel>
 </rss>
